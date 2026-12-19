@@ -1,0 +1,48 @@
+rules_version = '2';
+
+// Firebase Storage Security Rules for NepYub Shopping.
+// Deploy with: firebase deploy --only storage
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.role == 'admin';
+    }
+
+    function isSeller() {
+      return isSignedIn() && request.auth.token.role == 'seller';
+    }
+
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+
+    // Product images — public read, sellers/admins can upload (max 5MB).
+    match /products/{productId}/{fileName} {
+      allow read: if true;
+      allow write: if (isSeller() || isAdmin()) &&
+        isImage() && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Review photos uploaded by customers.
+    match /reviews/{reviewId}/{fileName} {
+      allow read: if true;
+      allow write: if isSignedIn() && isImage() && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // User avatars — only the owner can write their own.
+    match /users/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isSignedIn() && request.auth.uid == userId &&
+        isImage() && request.resource.size < 2 * 1024 * 1024;
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
