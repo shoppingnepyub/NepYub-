@@ -13,8 +13,8 @@ const jbMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jbmono", w
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: {
-    default: "NepYub Shopping — Nepal's Online Marketplace",
-    template: "%s | NepYub Shopping",
+    default: "NepYub Store — Nepal's Online Marketplace",
+    template: "%s | NepYub Store",
   },
   description:
     "Shop electronics, mobiles, fashion, groceries and more with fast delivery across Nepal. Pay by eSewa, Khalti, Fonepay, bank transfer, or cash on delivery.",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     "buy online Nepal",
   ],
   openGraph: {
-    title: "NepYub Shopping — Nepal's Online Marketplace",
+    title: "NepYub Store — Nepal's Online Marketplace",
     description: "Shop electronics, mobiles, fashion, groceries and more with fast delivery across Nepal.",
-    siteName: "NepYub Shopping",
+    siteName: "NepYub Store",
     locale: "en_NP",
     type: "website",
   },

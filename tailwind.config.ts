@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-// NepYub Shopping design tokens.
+// NepYub Store design tokens.
 // Palette is deliberately a vivid saffron-orange (not the muted terracotta
 // that AI tools default to) paired with a near-black slate and warm paper
 // white, so the brand reads as its own thing rather than a template.

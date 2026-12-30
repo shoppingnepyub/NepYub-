@@ -32,7 +32,7 @@ export default function Footer() {
     <footer className="mt-16 border-t border-black/5 bg-ink text-paper/80">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-12 sm:grid-cols-4">
         <div className="col-span-2 sm:col-span-1">
-          <div className="font-display text-lg font-800 text-paper">NepYub Shopping</div>
+          <div className="font-display text-lg font-800 text-paper">NepYub Store</div>
           <p className="mt-2 text-sm text-paper/60">
             Nepal&apos;s marketplace for everyday shopping — electronics to groceries, delivered nationwide.
           </p>
@@ -53,7 +53,7 @@ export default function Footer() {
         ))}
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-paper/50">
-        © {new Date().getFullYear()} NepYub Shopping. All rights reserved.
+        © {new Date().getFullYear()} NepYub Store. All rights reserved.
       </div>
     </footer>
   );

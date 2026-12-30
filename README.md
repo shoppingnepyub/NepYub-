@@ -1,4 +1,4 @@
-# NepYub Shopping
+# NepYub Store
 
 Nepal's online marketplace — a Next.js (App Router) + TypeScript + Tailwind CSS
 storefront with a customer dashboard, admin panel, and seller panel scaffold,

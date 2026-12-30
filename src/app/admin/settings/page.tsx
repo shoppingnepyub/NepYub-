@@ -18,7 +18,7 @@ export default function AdminSettingsPage() {
       <form onSubmit={handleSave} className="mt-6 space-y-4">
         <div>
           <label className="mb-1 block text-xs font-medium text-ink-muted">Store Name</label>
-          <input defaultValue="NepYub Shopping" className="w-full rounded-lg border border-black/10 px-3 py-2.5 text-sm outline-none focus:border-brand" />
+          <input defaultValue="NepYub Store" className="w-full rounded-lg border border-black/10 px-3 py-2.5 text-sm outline-none focus:border-brand" />
         </div>
         <div>
           <label className="mb-1 block text-xs font-medium text-ink-muted">Support Email</label>

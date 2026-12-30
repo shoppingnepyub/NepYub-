@@ -3,9 +3,9 @@ export const metadata = { title: "About Us" };
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="font-display text-2xl font-700 text-ink">About NepYub Shopping</h1>
+      <h1 className="font-display text-2xl font-700 text-ink">About NepYub Store</h1>
       <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-        NepYub Shopping connects buyers across all seven provinces of Nepal with local and
+        NepYub Store connects buyers across all seven provinces of Nepal with local and
         national sellers — from electronics and mobiles to groceries and fashion. We built
         NepYub around the payment methods people already trust: eSewa, Khalti, Fonepay, bank
         transfer, and Cash on Delivery.

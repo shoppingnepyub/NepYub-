@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Firestore Security Rules for NepYub Shopping.
+// Firestore Security Rules for NepYub Store.
 // Deploy with: firebase deploy --only firestore:rules
 //
 // Assumes each user's Firestore /users/{uid} document has a `role` field

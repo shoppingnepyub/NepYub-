@@ -17,7 +17,7 @@ export default function Navbar() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 text-xs">
           <span>Delivering across all 7 provinces of Nepal</span>
           <div className="flex gap-4">
-            <Link href="/seller/login" className="hover:text-brand">Sell on NepYub</Link>
+            
             <Link href="/contact" className="hover:text-brand">Help Center</Link>
           </div>
         </div>
